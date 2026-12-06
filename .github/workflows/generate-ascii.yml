@@ -1,0 +1,21 @@
+name: Generate ASCII Artwork
+
+on: push
+
+jobs:
+  ascii_job:
+     runs-on: ubuntu-latest
+     steps:
+       - name: Checkout repo
+         uses: actions/checkout@v4
+       - name: Install Cowsay
+         run: sudo apt-get install cowsay -y
+       - name: Execute cowsay
+         run: cowsay -f dragon "Run for cover " >>dragon.txt
+       - name: Test file exists
+         run: grep -i "dragon" dragon.txt
+       - name: Read and list
+         run: |
+          cat dragon.txt
+          ls -lrta
+         
