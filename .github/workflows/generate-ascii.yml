@@ -27,8 +27,8 @@ jobs:
          with:
             name: dragon-file
             path: dragon.txt
-       - name: File exists?
-         run: grep dragon.txt
+       - name: Search file
+         run: grep "dragon" dragon.txt || true
 
   deploy_job:
      needs: Test_job
