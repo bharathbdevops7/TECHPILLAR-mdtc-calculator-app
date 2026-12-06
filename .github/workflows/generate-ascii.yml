@@ -26,7 +26,6 @@ jobs:
          uses: actions/download-artifact@v7
          with:
             name: dragon-file
-            path: dragon.txt
        - name: Search file
          run: grep "dragon" dragon.txt || true
 
@@ -38,6 +37,5 @@ jobs:
          uses: actions/download-artifact@v7
          with:
             name: dragon-file
-            path: dragon.txt
        - name: Cat file
          run: cat dragon.txt
