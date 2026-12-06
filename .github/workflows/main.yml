@@ -11,5 +11,5 @@ jobs:
             - name: List files
               run:  ls
             - name: Read file
-              run: cat src/README.md
+              run: cat README.md
               
