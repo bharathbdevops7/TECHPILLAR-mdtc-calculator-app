@@ -17,6 +17,6 @@ jobs:
           cat dragon.txt
           ls -lrta
        - name: Test file exists
-         run: grep -i "dragon" dragon.txt
+         run: grep dragon.txt
        
          
