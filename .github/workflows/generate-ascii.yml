@@ -9,4 +9,6 @@ jobs:
        - name: Checkout repo
          uses: actions/checkout@v4
        - name: Executing Shell script
-         run: ./ascii-script.sh
+         run: |
+          chmod +x .github/workflows/ascii-script.sh
+          .github/workflows/ascii-script.sh
